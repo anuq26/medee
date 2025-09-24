@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="mn">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мэдээний веб сайт</title>
+  <style>
+    /* Ерөнхий */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      background: #b00;
+      color: white;
+      padding: 10px;
+    }
+
+    #nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      background: #b00;
+      border-bottom: 5px solid #ddd;
+      flex-wrap: wrap;
+    }
+
+    #nav li {
+      padding: 10px 15px;
+      color: white;
+      cursor: pointer;
+    }
+
+    #nav li:hover {
+      background: #a00;
+    }
+
+    #nav li.active {
+      background: #ddd;
+      color: #b00;
+    }
+
+    /* Layout (flex ашиглая) */
+    #container {
+      width: 1000px;
+      margin: auto;
+      display: flex;
+      gap: 10px;
+    }
+
+    #left,
+    #right {
+      width: 25%;
+    }
+
+    #main {
+      width: 50%;
+    }
+
+    #left>div,
+    #right>div {
+      height: 200px;
+      margin-bottom: 10px;
+    }
+
+    #widget_1 {
+      background: #ccc;
+    }
+
+    #widget_2 {
+      background: #bbc;
+    }
+
+    #widget_3 {
+      background: #aac;
+    }
+
+    #widget_7 {
+      background: #caa;
+    }
+
+    #widget_8 {
+      background: #c99;
+    }
+
+    #widget_9 {
+      background: #c88;
+    }
+
+    /* Контент */
+    #content {
+      background: #eee;
+      padding: 10px;
+    }
+
+    .post {
+      border-bottom: 1px solid #ccc;
+      padding: 10px;
+    }
+
+    .post .media {
+      width: 100%;
+      height: 200px;
+      background: #ccc;
+      text-align: center;
+      line-height: 200px;
+      color: #999;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    /* -------- Responsive -------- */
+
+    /* 800px - 999px */
+    @media (max-width: 999px) and (min-width: 800px) {
+      #container {
+        width: 800px;
+      }
+    }
+
+    /* 721px - 799px */
+    @media (max-width: 799px) and (min-width: 721px) {
+      #container {
+        width: 720px;
+      }
+    }
+
+    /* max 720px → бүх багана доош унах */
+    @media (max-width: 720px) {
+      #container {
+        width: 100%;
+        flex-direction: column;
+      }
+
+      #left,
+      #right,
+      #main {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>МЭДЭЭЛЭЛ</h1>
+    <p>МЭДЭЭ МЭДЭЭЛЛИЙН САЙТ</p>
+    <nav id="nav">
+      <ul>
+        <li class="active">Эхлэл</li>
+        <li>Улс төр</li>
+        <li>Эдийн засаг</li>
+        <li>Нийгэм</li>
+        <li>Дэлхий</li>
+        <li>Спорт</li>
+        <li>Соёл урлаг</li>
+        <li>Дэлгүүр</li>
+      </ul>
+    </nav>
+  </header>
+
+  <div id="container">
+    <aside id="left">
+      <div id="widget_1"></div>
+      <div id="widget_2"></div>
+      <div id="widget_3"></div>
+    </aside>
+
+    <main id="main">
+      <div id="content">
+        <article class="post">
+          <div class="media">Хүнс</div>
+          <h3>Импортыг орлох бүтээгдэхүүн үйлдвэрлэв</h3>
+          <p>Импортыг орлох үйлдвэрлэл бүтээгдэхүүн болох хуруун суг эс орондоо хийж ашиглав</p>
+        </article>
+        <article class="post">
+          <div class="media">Milko</div>
+          <h3>Импортыг орлох бүтээгдэхүүн үйлдвэрлэв</h3>
+          <p>Импортыг орлох үйлдвэрлэл бүтээгдэхүүн болох хуруун суг эс орондоо хийж ашиглав</p>
+        </article>
+      </div>
+    </main>
+
+    <aside id="right">
+      <div id="widget_7"></div>
+      <div id="widget_8"></div>
+      <div id="widget_9"></div>
+    </aside>
+  </div>
+</body>
+
+</html>
